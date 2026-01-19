@@ -1,4 +1,4 @@
-const API_URL = 'http://crudcrud.com/api/http://crudcrud.com/api/7e401e06594842159533e5e2123a0dbe/tarefa';
+const API_URL = 'https://crudcrud.com/api/3a11d4375afb48ba9de5dc0d8c1b9265/pessoa';
 
 const form = document.getElementById('clientForm');
 const list = document.getElementById('clientList');
@@ -61,3 +61,8 @@ list.addEventListener('click', async (event) => {
 
 // Inicialização
 loadClients();
+function mostrarMensagemBoasVindas() {
+    alert("Bem-Vindo ao nosso cadastro de clientes!");
+}
+setTimeout(mostrarMensagemBoasVindas, 5000);
+console.log("Mensagem agendada para aparecer em 5 segundos...");
